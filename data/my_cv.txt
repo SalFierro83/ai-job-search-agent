@@ -1,0 +1,66 @@
+SALVATORE FIERRO
+Junior Data Analyst |BI & Reporting Analyst | SQL, Tableau & Python
+Amager, Copenhagen, Denmark | +45 77 22 40 74 | sal.fierro83@gmail.com
+LinkedIn: linkedin.com/in/sal-fierro | GitHub: github.com/SalFierro83 |
+Tableau Portfolio: public.tableau.com/app/profile/sal.fierro
+PROFILE
+Data-driven Business Analytics undergraduate (BSc in Data Science & Business Analytics) transitioning into Business
+Intelligence and Data Reporting with 10+ years of commercial management experience. Proven track record of building KPI
+dashboards, churn models, and demand forecasts that drove +83% monthly revenue growth in previous operations.
+Combines strong stakeholder communication and commercial intuition with hands-on technical skills in SQL, Python (Pandas),
+Tableau, and Excel.
+TECHNICAL SKILLS & LANGUAGES
+• BI & Data Visualisation: Business Intelligence (BI), Data Visualisation, Dashboard Development and interactive reporting
+in Tableau; Microsoft Excel (financial forecasting and churn modelling).
+• Programming & Databases: SQL (queries and data extraction), Python (Pandas), Data Cleaning, Data Transformation and
+Data Quality checks.
+• Analytics & Reporting: KPI Governance, Cohort and Churn Analysis, Demand Forecasting, and Customer Segmentation.
+• Languages: English (Fluent), Italian (Native), and Danish (Beginner – actively studying).
+FEATURED BI & ANALYTICS PROJECTS
+• Novo Nordisk 2025: Balancing Growth and Restructuring (View on Tableau Public)
+Built an executive dashboard evaluating financial growth, restructuring metrics, and corporate performance.
+• Membership Churn & Retention Dashboard (View on Tableau Public)
+Analysed customer churn drivers, engagement patterns, and retention cohorts to identify actionable retention levers.
+• Danish Elections 2022 - 2025 Forecast (View on Tableau Public)
+Developed a forecasting and visualisation model tracking historical polling shifts and Danish electoral trends.
+• Global Sales & Profitability Analysis (University of London coursework, Tableau)
+Built five Tableau dashboards on a 10,000-order dataset (2021 - 2025) covering sales and profit trends, product
+performance, customer segmentation, geography and shipping. Found an average profit margin of 10.6% and showed
+that heavy discounting and high shipping costs were driving losses.
+PROFESSIONAL EXPERIENCE
+Studio Manager | BFT Frederiksberg, Copenhagen
+August 2026 - November 2026 (Studio closed due to company bankruptcy filing)
+Boutique fitness and functional training studio in Frederiksberg.
+• Built and maintained operational KPI reporting (Operational Analytics and Performance Reporting) covering sales
+performance, class utilisation, attendance trends and member retention. Managed a team of five day to day and grew
+the client base from 116 to 140 members.
+• Analysed customer engagement data to identify churn risks and support commercial growth initiatives.
+• Applied demand and attendance forecasting to optimise staff scheduling and resource allocation.
+Health Club Manager | Dolphin Square Fitness Club, London
+2023 - 2025
+Full-service private health and wellness club in central London.
+• Built KPI dashboards tracking monthly revenue, facility utilisation, sales conversion, and member retention.
+• Increased active membership by 140% (from 500 to 1,200 members) through data-led retention tracking.
+• Grew monthly recurring revenue by 83% (from £30k to £55k) by aligning commercial decisions with performance
+reporting.
+Studio Manager | Kobox & Barrecore Chelsea, London
+2022 - 2023
+Multi-site boutique fitness studios in West London.
+• Analysed class attendance, capacity utilisation, and sales data to optimise weekly timetables and trainer allocation.
+• Supported acquisition and retention reporting that added ~200 net new members.
+Founder & Managing Owner | CrossFit Elephant & Castle, London
+2018 - 2022
+Independent strength and conditioning facility.
+• Designed Excel-based financial forecasting, member churn, and unit-profitability models.
+• Delivered 14% annual revenue growth and improved operating margins using structured KPI tracking.
+Early Career: Personal Trainer & Coach
+2013 - 2018
+Delivered client performance tracking and operational support across multiple UK fitness businesses.
+EDUCATION & CERTIFICATIONS
+• BSc in Data Science & Business Analytics, Part-time, Expected 2029, The Open University.
+• Certificate of Higher Education, Data Science & Business Analytics, 2026, University of London.
+• Certifications: Python for Everybody (University of Michigan), Probability & Statistics (University of London), and
+Introduction to Calculus (University of Sydney).
+INTERESTS & REFERENCES
+• Interests: CrossFit, photography, hiking, custom-built motorcycles, and playing the piano.
+• References: Available upon request (including Danish and UK leadership references).

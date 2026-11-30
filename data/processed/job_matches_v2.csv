@@ -1,0 +1,11 @@
+company,job_title,match_score,matched_skills
+Lenus,Junior Data Analyst,6,"python, sql, analytics, reporting, dashboard, data visualisation"
+Pleo,BI Analyst,6,"sql, excel, analytics, reporting, dashboard, data visualisation"
+Lunar,Data Analyst,3,"sql, excel, dashboard"
+Novo Nordisk,Data Analyst,3,"excel, analytics, reporting"
+Maersk,Reporting Analyst,3,"sql, reporting, dashboard"
+Trustpilot,Analytics Associate,2,"analytics, reporting"
+Too Good To Go,Business Analyst,2,"analytics, reporting"
+Netcompany,Junior Data Consultant,2,"sql, analytics"
+Danske Bank,Data Analyst,2,"python, sql"
+Siteimprove,Junior BI Specialist,1,sql
