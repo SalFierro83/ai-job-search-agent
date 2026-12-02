@@ -1,101 +1,130 @@
-🤖 AI Job Search Agent
-An AI-powered analytics project that evaluates job opportunities by comparing a candidate's CV against job descriptions using ATS-style matching and Natural Language Processing (NLP).
+# AI Job Search Agent
 
-📌 Overview
-Finding relevant jobs can be time-consuming.
+## Overview
 
-This project automates part of that process by:
+This project evaluates job opportunities by comparing a candidate's CV against job descriptions. It combines keyword-based ATS matching and Natural Language Processing (NLP) to identify suitable roles and generate recommendations.
 
-Extracting skills from a CV
-Matching skills against job descriptions
-Calculating ATS-style match scores
-Measuring CV-job similarity using NLP
-Generating job recommendations
-Producing Power BI-ready datasets
+---
 
-🚀 Features
+## Objective
+
+The aim of the project is to automate part of the job search process by analysing how well a candidate's skills and experience align with available opportunities.
+
+---
+
+## Technologies Used
+
+The project was built using:
+
+- Python
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Git & GitHub
+- Power BI
+
+---
+
+## Project Workflow
+
+The project follows the following process:
+
+```text
+CV
+↓
 Skill Extraction
-Extracts skills from a CV, including:
-
-SQL
-Python
-Excel
-Tableau
-Analytics
-Reporting
-Dashboard Development
-Data Visualisation
-Pandas
-ATS Keyword Matching
-Compares candidate skills against job descriptions to identify:
-
-Matching skills
-Match score
-Skill overlap
+↓
+ATS Matching
+↓
 NLP Similarity Scoring
-Uses:
+↓
+Job Recommendations
+↓
+Power BI Dashboard
+```
 
-TF-IDF Vectorisation
-Cosine Similarity
-to compare complete CV content against job descriptions.
+---
 
-Recommendation Engine
-Generates:
+## Skill Extraction
 
-Strong Fit
-Moderate Fit
-Weak Fit
-recommendations based on skill and similarity scores.
+Skills are extracted from the candidate's CV and stored for further analysis.
 
-🛠 Technologies Used
-Category	Technology
-Programming	Python
-Data Analysis	Pandas
-Visualisation	Matplotlib
-NLP	Scikit-learn
-Similarity Analysis	TF-IDF, Cosine Similarity
-Version Control	Git
-Business Intelligence	Power BI
+Examples include:
 
-📊 Example Results
-Company	Match Score	Similarity Score	Recommendation
-Novo Nordisk	3	20.0	Strong Fit
-Lenus	3	19.6	Strong Fit
-Pleo	3	18.3	Strong Fit
-Lunar	3	14.0	Strong Fit
-📸 Visualisations
-Jobs by Location
-Jobs by Location
+- SQL
+- Python
+- Excel
+- Tableau
+- Analytics
+- Reporting
 
-Jobs by Company
-Jobs by Company
+---
 
-📁 Project Structure
-ai-job-search-agent/
+## ATS Matching
 
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── outputs/
-│
-├── src/
-│
-├── README.md
-└── requirements.txt
+The extracted skills are compared with job descriptions to identify matching keywords and calculate a match score.
 
-🔮 Future Improvements
-Automated job collection from company career pages
-LinkedIn integration
-Application tracking workflow
-Email recommendation system
-LLM-powered job analysis
-Embedding-based similarity matching
+The result is a ranked list of opportunities based on skill overlap.
 
-👨‍💻 Author
+---
+
+## NLP Similarity Analysis
+
+TF-IDF Vectorisation and Cosine Similarity are used to compare the full content of the CV with each job description.
+
+This provides a similarity score that goes beyond simple keyword matching.
+
+---
+
+## Recommendation Engine
+
+Each opportunity is categorised into one of three recommendation levels:
+
+- Strong Fit
+- Moderate Fit
+- Weak Fit
+
+This makes it easier to prioritise job applications.
+
+---
+
+## Example Results
+
+| Company | Similarity Score | Recommendation |
+|----------|----------------:|---------------|
+| Novo Nordisk | 20.0 | Strong Fit |
+| Lenus | 19.6 | Strong Fit |
+| Pleo | 18.3 | Strong Fit |
+| Lunar | 14.0 | Strong Fit |
+
+---
+
+## Visualisations
+
+### Jobs by Company
+
+![Jobs by Company](outputs/jobs_by_company.png)
+
+### Jobs by Location
+
+![Jobs by Location](outputs/jobs_by_location.png)
+
+---
+
+## Future Improvements
+
+Potential future enhancements include:
+
+- Automated job collection from company career pages
+- LinkedIn integration
+- Application tracking
+- Email notifications
+- Advanced NLP models
+
+---
+
+## Author
+
 Sal Fierro
 
-Aspiring Data Analyst | Business Analytics & Data Science Student
-
-Key Skills Demonstrated
-Python • Pandas • Data Cleaning • ETL • NLP • TF-IDF • Cosine Similarity • Git • GitHub • Power BI • Data Visualisation
+Business Analytics & Data Science Student
