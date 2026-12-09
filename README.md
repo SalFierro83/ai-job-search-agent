@@ -6,6 +6,12 @@ This project evaluates job opportunities by comparing a candidate's CV against j
 
 ---
 
+## Dashboard Preview
+
+![AI Job Search Agent Dashboard](outputs/dashboard_overview.png)
+
+---
+
 ## Objective
 
 The aim of the project is to automate part of the job search process by analysing how well a candidate's skills and experience align with available opportunities.
