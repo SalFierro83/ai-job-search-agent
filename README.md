@@ -8,7 +8,7 @@ This project evaluates job opportunities by comparing a candidate's CV against j
 
 ## Dashboard Preview
 
-![Dashboard Overview](outputs/dashboard_overview.png)
+![Dashboard Overview](outputs/Dashboard_overview.png)
 
 ---
 
