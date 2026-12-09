@@ -8,7 +8,7 @@ This project evaluates job opportunities by comparing a candidate's CV against j
 
 ## Dashboard Preview
 
-![AI Job Search Agent Dashboard](outputs/dashboard_overview.png)
+![Dashboard Overview](outputs/dashboard_overview.png)
 
 ---
 
