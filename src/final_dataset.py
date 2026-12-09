@@ -13,13 +13,26 @@ final = matches.merge(
     on=["company", "job_title"]
 )
 
-final["recommendation"] = final[
-    "match_score"
-].apply(
-    lambda x:
-    "Strong Fit" if x >= 3
-    else "Moderate Fit" if x >= 2
-    else "Weak Fit"
+def recommend(row):
+
+    if row["similarity_score"] >= 18:
+        return "Strong Fit"
+
+    elif row["similarity_score"] > 10:
+        return "Moderate Fit"
+
+    else:
+        return "Weak Fit"
+
+
+final["recommendation"] = final.apply(
+    recommend,
+    axis=1
+)
+
+final = final.sort_values(
+    by="similarity_score",
+    ascending=False
 )
 
 final.to_csv(

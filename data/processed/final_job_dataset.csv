@@ -1,11 +1,11 @@
 company,job_title,match_score,matched_skills,similarity_score,recommendation
+Novo Nordisk,Data Analyst,3,"excel, analytics, reporting",20.0,Strong Fit
 Lenus,Junior Data Analyst,6,"python, sql, analytics, reporting, dashboard, data visualisation",19.6,Strong Fit
 Pleo,BI Analyst,6,"sql, excel, analytics, reporting, dashboard, data visualisation",18.3,Strong Fit
-Lunar,Data Analyst,3,"sql, excel, dashboard",14.0,Strong Fit
-Novo Nordisk,Data Analyst,3,"excel, analytics, reporting",20.0,Strong Fit
-Maersk,Reporting Analyst,3,"sql, reporting, dashboard",7.5,Strong Fit
-Trustpilot,Analytics Associate,2,"analytics, reporting",10.2,Moderate Fit
 Too Good To Go,Business Analyst,2,"analytics, reporting",14.5,Moderate Fit
-Netcompany,Junior Data Consultant,2,"sql, analytics",7.8,Moderate Fit
+Lunar,Data Analyst,3,"sql, excel, dashboard",14.0,Moderate Fit
 Danske Bank,Data Analyst,2,"python, sql",11.9,Moderate Fit
+Trustpilot,Analytics Associate,2,"analytics, reporting",10.2,Moderate Fit
+Netcompany,Junior Data Consultant,2,"sql, analytics",7.8,Weak Fit
+Maersk,Reporting Analyst,3,"sql, reporting, dashboard",7.5,Weak Fit
 Siteimprove,Junior BI Specialist,1,sql,3.4,Weak Fit
